@@ -1,0 +1,620 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Pak Robert — UI/UX Design Portfolio</title>
+  <link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard/dist/web/static/pretendard.css">
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@500;600;700&family=Poppins:wght@400;500&display=swap">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body data-screen="hero">
+  <!-- Persistent Fixed Header (Frame 9) -->
+  <header id="site-header" class="site-header">
+    <div class="header-left">
+      <button type="button" id="nav-projects" class="nav-btn">Projects</button>
+      <button type="button" id="nav-cv" class="nav-btn">CV</button>
+    </div>
+
+    <button type="button" id="nav-brand" class="nav-brand" aria-label="Return to Home">UI/UX DESIGN</button>
+
+    <div class="header-right">
+      <button type="button" id="nav-about" class="nav-btn">About</button>
+    </div>
+  </header>
+
+  <!-- Shared 16:9 Viewport Stage for Screen 1, Transition Videos, and Screen 2 -->
+  <main id="stage-shell" class="stage-shell">
+    <!-- Edge-to-edge Figma oval glow backdrop behind stage -->
+    <div class="stage-global-oval" aria-hidden="true">
+      <img src="assets/figma/ellipse-glow.svg" alt="">
+    </div>
+
+    <div id="stage-16x9" class="stage-16x9">
+      <!-- SCREEN 1: HERO -->
+      <section id="screen-hero" class="stage-layer is-active" aria-label="Designer Hero">
+        <img id="hero-bg-img" src="assets/images/screen-1.png" alt="Pak Robert UI/UX Designer" class="stage-bg" draggable="false">
+      </section>
+
+      <!-- TRANSITION VIDEO LAYER (Forward & Reverse) -->
+      <div id="transition-layer" class="stage-layer transition-layer" aria-hidden="true">
+        <video id="transition-video-fwd" class="transition-video" src="assets/video/transition-1.mp4" poster="assets/images/screen-1.png" muted playsinline preload="auto"></video>
+        <video id="transition-video-rev" class="transition-video" src="assets/video/transition-1-reverse.mp4" poster="assets/images/screen-2.png" muted playsinline preload="auto"></video>
+      </div>
+
+      <!-- SCREEN 2: PROJECTS CAROUSEL -->
+      <section id="screen-projects" class="stage-layer" aria-label="Projects Showcase">
+        <img id="projects-bg-img" src="assets/images/screen-2.png" alt="MacBook Pro Display Frame" class="stage-bg" draggable="false">
+
+        <div id="macbook-screen" class="macbook-screen" role="button" tabindex="0" aria-label="Open Case Study Details">
+          <div id="cases-track" class="cases-track">
+            <!-- CASE 1 SLIDE: SIMMETA SOLID RECON -->
+            <article class="case-slide is-current" data-case="0">
+              <div class="slide-bg-wrap case1-bg-wrap">
+                <img src="assets/figma/case1-cover.png" alt="SIMMETA Solid Recon 3D City" class="case1-cover-img" draggable="false">
+              </div>
+              <div class="slide-gradient case1-gradient"></div>
+              <div class="case1-slide-copy">
+                <h2 class="case-hero-title">
+                  <span class="title-white">SIMMETA</span>
+                  <span class="title-grad">SOLID RECON</span>
+                </h2>
+                <p class="case-hero-sub-bold">GeoAI 기반 객체형<br>디지털트윈 자동<br>구축 솔루션</p>
+              </div>
+              <span class="open-case-pill">View Case Study →</span>
+            </article>
+
+            <!-- CASE 2 SLIDE: GeoAqua AI -->
+            <article class="case-slide" data-case="1">
+              <div class="slide-bg-wrap case2-bg-wrap">
+                <img src="assets/figma/case2-cover.png" alt="GeoAqua AI Marine Monitoring" class="case2-cover-img" draggable="false">
+              </div>
+              <div class="slide-gradient case2-gradient"></div>
+              <div class="case2-logos">
+                <img src="assets/figma/case2-logo-khoa.png" alt="국립해양조사원" class="logo-khoa" draggable="false">
+                <span class="logo-cross" aria-hidden="true"></span>
+                <img src="assets/figma/case2-logo-neospectra.svg" alt="NEOSPECTRA" class="logo-neospectra" draggable="false">
+              </div>
+              <div class="case2-slide-copy">
+                <h2 class="case-hero-title title-grad">GeoAqua AI</h2>
+                <p class="case-hero-sub-med">Marine Territory &amp;<br>Aquaculture Monitoring<br>Platform</p>
+              </div>
+              <span class="open-case-pill">View Case Study →</span>
+            </article>
+
+            <!-- CASE 3 SLIDE: SIMMETA LiDARRecon -->
+            <article class="case-slide" data-case="2">
+              <div class="slide-bg-wrap case3-bg-wrap">
+                <img src="assets/figma/case3-cover-1.png" alt="" class="case3-cover-base" draggable="false">
+                <img src="assets/figma/case3-cover-2.png" alt="SIMMETA LiDARRecon Point Cloud" class="case3-cover-top" draggable="false">
+              </div>
+              <div class="case3-slide-copy">
+                <img src="assets/figma/case3-logo-simmeta.svg" alt="SIMMETA" class="case3-logo-simmeta" draggable="false">
+                <img src="assets/figma/case3-logo-lidarrecon.svg" alt="LiDARRecon" class="case3-logo-lidar" draggable="false">
+                <p class="case-hero-sub-med">AI Road Mapping &amp;<br>LiDAR Segmentation Tool</p>
+              </div>
+
+              <!-- Faithful Function Sidebar from Figma (I17:209;53:2432) -->
+              <div class="case3-sidebar" aria-hidden="true">
+                <div class="c3s-tabs">
+                  <div class="c3s-tab-collapse">◂</div>
+                  <div class="c3s-tab active">Function</div>
+                  <div class="c3s-tab">Track List</div>
+                </div>
+                <div class="c3s-body">
+                  <div class="c3s-search"> Search</div>
+
+                  <div class="c3s-section">
+                    <div class="c3s-sec-title">View</div>
+                    <div class="c3s-grid-3">
+                      <div class="c3s-tile"><img src="assets/figma/case3-icons/rotate-camera-right.svg" alt=""><span>Camera<br>Reset</span></div>
+                      <div class="c3s-tile"><img src="assets/figma/case3-icons/page-edit.svg" alt=""><span>Edit<br>Properties</span></div>
+                      <div class="c3s-tile"><img src="assets/figma/case3-icons/add-media-image.svg" alt=""><span>3D<br>Background</span></div>
+                      <div class="c3s-tile"><img src="assets/figma/case3-icons/trash.svg" alt=""><span>Delete<br>selected</span></div>
+                      <div class="c3s-tile"><img src="assets/figma/case3-icons/shopping-code-error.svg" alt=""><span>Point Cloud</span></div>
+                      <div class="c3s-tile"><img src="assets/figma/case3-icons/kakao-roadview.svg" alt=""><span>Kakao<br>Roadview</span></div>
+                    </div>
+                  </div>
+
+                  <div class="c3s-section">
+                    <div class="c3s-sec-title">Edit</div>
+                    <div class="c3s-grid-3">
+                      <div class="c3s-tile"><img src="assets/figma/case3-icons/line.svg" alt=""><span>Line<br>Rotation</span></div>
+                      <div class="c3s-tile"><img src="assets/figma/case3-icons/git-fork.svg" alt=""><span>Line<br>Combination</span></div>
+                      <div class="c3s-tile"><img src="assets/figma/case3-icons/move-right.svg" alt=""><span>Point<br>Auto-move</span></div>
+                      <div class="c3s-tile"><img src="assets/figma/case3-icons/data-transfer-both.svg" alt=""><span>Line Direction<br>Change</span></div>
+                      <div class="c3s-tile"><img src="assets/figma/case3-icons/data-transfer-up.svg" alt=""><span>Adjacent<br>Lane Ref.</span></div>
+                      <div class="c3s-tile"><img src="assets/figma/case3-icons/move-right-1.svg" alt=""><span>Vertex<br>Spacing</span></div>
+                      <div class="c3s-tile"><img src="assets/figma/case3-icons/git-commit.svg" alt=""><span>Merge Nearby<br>Points</span></div>
+                      <div class="c3s-tile"><img src="assets/figma/case3-icons/transition-left.svg" alt=""><span>Line to<br>Polygon</span></div>
+                      <div class="c3s-tile"><img src="assets/figma/case3-icons/transition-left.svg" alt=""><span>Line / Polygon</span></div>
+                    </div>
+                  </div>
+
+                  <div class="c3s-section">
+                    <div class="c3s-sec-title">Create</div>
+                    <div class="c3s-grid-3">
+                      <div class="c3s-tile"><img src="assets/figma/case3-icons/data-transfer-both-1.svg" alt=""><span>Road Surface</span></div>
+                      <div class="c3s-tile"><img src="assets/figma/case3-icons/ease-curve-control-points.svg" alt=""><span>Curved Link</span></div>
+                      <div class="c3s-tile"><img src="assets/figma/case3-icons/linear.svg" alt=""><span>Straight Link</span></div>
+                      <div class="c3s-tile"><img src="assets/figma/case3-icons/flip-forward.svg" alt=""><span>U-Turn Link</span></div>
+                      <div class="c3s-tile"><img src="assets/figma/case3-icons/data-transfer-both-2.svg" alt=""><span>Multi-Lane</span></div>
+                    </div>
+                  </div>
+
+                  <div class="c3s-section">
+                    <div class="c3s-sec-title">Polygon Split/Merge</div>
+                    <div class="c3s-check-row">
+                      <span class="c3s-chk"><img src="assets/figma/case3-icons/live-area.svg" alt=""></span>
+                      <span>Create New</span>
+                    </div>
+                    <div class="c3s-grid-3">
+                      <div class="c3s-tile"><img src="assets/figma/case3-icons/asana.svg" alt=""><span>Split by Point</span></div>
+                      <div class="c3s-tile"><img src="assets/figma/case3-icons/git-fork-1.svg" alt=""><span>Split by Line</span></div>
+                      <div class="c3s-tile"><img src="assets/figma/case3-icons/exclude.svg" alt=""><span>Merge Faces</span></div>
+                    </div>
+                  </div>
+
+                  <div class="c3s-section">
+                    <div class="c3s-sec-title">Detection</div>
+                    <div class="c3s-check-row">
+                      <span class="c3s-chk"><img src="assets/figma/case3-icons/live-area.svg" alt=""></span>
+                      <span>Detect High Edges</span>
+                    </div>
+                    <div class="c3s-grid-3">
+                      <div class="c3s-tile"><img src="assets/figma/case3-icons/data-transfer-both-3.svg" alt=""><span>Detect<br>Lane</span></div>
+                      <div class="c3s-tile"><img src="assets/figma/case3-icons/grid-search.svg" alt=""><span>Line Detection<br>Setting</span></div>
+                      <div class="c3s-tile"><img src="assets/figma/case3-icons/remove-selection.svg" alt=""><span>Auto-Detect<br>Lines</span></div>
+                    </div>
+                    <div class="c3s-grid-2">
+                      <div class="c3s-tile"><img src="assets/figma/case3-icons/corner-bottom-left.svg" alt=""><span>Split Lane Links<br>by Section (A3, RS2)</span></div>
+                      <div class="c3s-tile"><img src="assets/figma/case3-icons/sort-amount-down.svg" alt=""><span>Align Lane Link<br>Nodes by Selection</span></div>
+                      <div class="c3s-tile"><img src="assets/figma/case3-icons/corner-bottom-right.svg" alt=""><span>Create Section<br>from Road Boundary</span></div>
+                      <div class="c3s-tile"><img src="assets/figma/case3-icons/corner-bottom-right-1.svg" alt=""><span>Create Section<br>by Inner Point</span></div>
+                      <div class="c3s-tile"><img src="assets/figma/case3-icons/corner-bottom-right-2.svg" alt=""><span>Create Section<br>by Multiple Points</span></div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+              <span class="open-case-pill">View Case Study →</span>
+            </article>
+          </div>
+        </div>
+
+        <!-- Carousel Arrow Controls -->
+        <button type="button" id="btn-prev-case" class="carousel-arrow arrow-left" aria-label="Previous project">
+          <img src="assets/figma/arrow-left.svg" alt="">
+        </button>
+        <button type="button" id="btn-next-case" class="carousel-arrow arrow-right" aria-label="Next project">
+          <img src="assets/figma/arrow-right.svg" alt="">
+        </button>
+
+        <!-- Subtle indicator dots -->
+        <div class="case-dots" role="tablist" aria-label="Case selector">
+          <button type="button" class="case-dot is-active" data-goto="0" aria-label="Case 1: SIMMETA SOLID RECON"></button>
+          <button type="button" class="case-dot" data-goto="1" aria-label="Case 2: GeoAqua AI"></button>
+          <button type="button" class="case-dot" data-goto="2" aria-label="Case 3: SIMMETA LiDARRecon"></button>
+        </div>
+      </section>
+
+      <!-- Swinging Designer Card (separate layer above transition video for smooth fly-up/drop-down) -->
+      <aside id="designer-card" class="designer-card-fly" aria-label="Designer ID Card">
+        <div class="designer-card-swing">
+          <div class="card-holder-wrap">
+            <img src="assets/figma/card-lanyard-holder.png" alt="" class="card-holder-img" draggable="false">
+          </div>
+
+          <div class="card-face">
+            <div class="card-title-block">
+              <p>DESIGNER</p>
+              <p>card</p>
+            </div>
+            <p class="card-year">2026</p>
+            <div class="card-divider">
+              <img src="assets/figma/card-divider.svg" alt="">
+            </div>
+            <p class="card-subtitle">DESIGNER</p>
+
+            <div class="card-photo">
+              <img src="assets/figma/card-photo-crisp.png" alt="Pak Robert portrait" class="card-photo-top" draggable="false">
+            </div>
+
+            <div class="card-meta-list">
+              <div class="card-meta-row">
+                <span>NAME</span>
+                <span>PAK ROBERT</span>
+              </div>
+              <div class="card-meta-row">
+                <span>ROLE</span>
+                <span>ux/ui</span>
+              </div>
+              <div class="card-meta-row">
+                <span>EXPERIENCE</span>
+                <span>8+ years</span>
+              </div>
+              <div class="card-meta-row">
+                <span>RESUME</span>
+                <button type="button" id="card-pdf-btn" class="card-pdf-btn">
+                  <span>PDF download</span>
+                  <span class="card-arrow-box" aria-hidden="true">
+                    <img src="assets/figma/card-arrow.svg" alt="">
+                  </span>
+                </button>
+              </div>
+            </div>
+          </div>
+        </div>
+      </aside>
+    </div>
+  </main>
+
+  <!-- SCREEN 3: CASE 1 EXPANDED (63:7696) -->
+  <section id="screen-case-1" class="case-detail-screen" aria-label="Case 1: SIMMETA Solid Recon">
+    <div class="case-scroll-surface case-surface-1">
+      <div class="case-container">
+      <button type="button" class="back-to-projects-btn" data-back-projects>← Back to Projects</button>
+
+      <!-- Hero Row with Sketchfab 3D Embed -->
+      <div class="case1-hero-row">
+        <div class="case1-hero-text">
+          <h1 class="case-hero-title">
+            <span class="title-white">SIMMETA</span>
+            <span class="title-grad">SOLID RECON</span>
+          </h1>
+          <p class="case-hero-sub-bold">GeoAI 기반 객체형<br>디지털트윈 자동<br>구축 솔루션</p>
+        </div>
+
+        <div class="sketchfab-slot">
+          <div class="sketchfab-embed-wrapper">
+            <iframe
+              id="sketchfab-iframe"
+              title="Solid Recon_ City"
+              frameborder="0"
+              allowtransparency="true"
+              allowfullscreen
+              mozallowfullscreen="true"
+              webkitallowfullscreen="true"
+              allow="autoplay; fullscreen; xr-spatial-tracking"
+              xr-spatial-tracking
+              execution-while-out-of-viewport
+              execution-while-not-rendered
+              web-share
+              data-src="https://sketchfab.com/models/b3c660ed2b1d4124b3e50bdde5db8387/embed?autospin=0.2&autostart=1&transparent=1&ui_infos=0&ui_controls=0&ui_stop=0&ui_hint=0">
+            </iframe>
+          </div>
+        </div>
+      </div>
+
+      <!-- Role + Headline + UI Mockup -->
+      <div class="case-split-row case-role-row">
+        <div class="case-left-col">
+          <div class="role-row">
+            <span class="role-label">담당 역할:</span>
+            <span class="role-tag">
+              <img src="assets/figma/bracket-left.svg" alt="" class="bracket">
+              <span>프로덕트 기획 (IA/워크플로우 설계) 및 UI/UX 디자인 총괄</span>
+              <img src="assets/figma/bracket-right.svg" alt="" class="bracket bracket-r">
+            </span>
+          </div>
+          <h2 class="case-section-h2">SIMMETA<br>Solid Recon <br>3D 공간정보 구축 솔루션 기획 및 UI/UX 설계</h2>
+        </div>
+        <div class="case-right-media">
+          <img src="assets/figma/case1-ui-top.png" alt="SIMMETA Solid Recon UI" class="case-ui-img" loading="lazy">
+        </div>
+      </div>
+
+      <!-- Overview -->
+      <div class="case-split-row case-overview-row">
+        <h2 class="case-section-h2">프로젝트 개요 및 역할</h2>
+        <p class="case-body-lg">항공·드론 영상과 DEM·EO 데이터를 활용해 도시의 3D 공간정보(LOD1~3)를 구축하는 데스크톱 솔루션입니다. 본 프로젝트에서 저는 초기 기획 단계부터 참여하여 프로그램의 전체 기능 구조(IA), 사용자 작업 시퀀스, 그리고 개발 우선순위 로드맵까지 0-to-1으로 설계했습니다. 복잡한 엔지니어링 알고리즘을 실제 실무자가 막힘없이 다룰 수 있는 직관적인 제품으로 구조화하는 데 집중했습니다.</p>
+      </div>
+
+      <!-- Strategy + UI Image -->
+      <div class="case-strategy-block">
+        <h2 class="case-section-h2">핵심 기획 및 UX/UI 설계 전략</h2>
+        <div class="case1-strategy-grid">
+          <div class="strategy-pills-col">
+            <div class="strategy-line" aria-hidden="true"></div>
+            <div class="strategy-pill">2 모듈 아키텍처 설계</div>
+            <div class="strategy-pill">단계별 엔드투엔드<br>워크플로우 정립</div>
+            <div class="strategy-pill">개발 로드맵 및<br>기능 위계 구조화</div>
+            <div class="strategy-pill">전문 도화·편집<br>도구의 사용성 최적화</div>
+          </div>
+          <div class="case1-strategy-media">
+            <img src="assets/figma/case1-ui-strategy.png" alt="SIMMETA Solid Recon 3D Editor Strategy" class="case-ui-img" loading="lazy">
+          </div>
+        </div>
+      </div>
+
+      <!-- Blueprint (Interactive Zoomable PDF) -->
+      <div class="case-blueprint-block">
+        <h2 class="case-section-h2">솔루션 전체 기능 구조도 및 워크플로우</h2>
+        <div class="blueprint-wrap">
+          <div class="blueprint-toolbar">
+            <span class="blueprint-label">Architecture &amp; Workflow (PDF — Zoomable)</span>
+            <div class="blueprint-actions">
+              <a href="assets/docs/SD-scheme.pdf" target="_blank" rel="noopener noreferrer" class="blueprint-action-btn">Open Fullscreen ↗</a>
+              <a href="assets/docs/SD-scheme.pdf" download="SD-scheme.pdf" target="_blank" rel="noopener noreferrer" class="blueprint-action-btn">Download PDF</a>
+            </div>
+          </div>
+          <iframe src="assets/docs/SD-scheme.pdf#toolbar=1&navpanes=0&view=FitH" class="blueprint-pdf-frame" title="SIMMETA Solid Recon Architecture &amp; Workflow PDF"></iframe>
+        </div>
+      </div>
+
+      <!-- Video 1 (SD) -->
+      <div class="case-video-block">
+        <div class="video-frame">
+          <video class="case-video" controls playsinline preload="metadata" poster="assets/video/sd-poster.jpg">
+            <source src="assets/video/sd-web.mp4" type="video/mp4">
+          </video>
+        </div>
+      </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- SCREEN 3: CASE 2 EXPANDED (68:8859) -->
+  <section id="screen-case-2" class="case-detail-screen" aria-label="Case 2: GeoAqua AI">
+    <div class="case-scroll-surface case-surface-2">
+      <div class="case-container">
+      <button type="button" class="back-to-projects-btn" data-back-projects>← Back to Projects</button>
+
+      <!-- Hero Banner -->
+      <div class="case-banner">
+        <img src="assets/figma/case2-cover.png" alt="GeoAqua AI Marine Monitoring" class="case2-cover-img" draggable="false">
+        <div class="slide-gradient case2-gradient"></div>
+        <div class="case2-logos banner-logos">
+          <img src="assets/figma/case2-logo-khoa.png" alt="국립해양조사원" class="logo-khoa" draggable="false">
+          <span class="logo-cross" aria-hidden="true"></span>
+          <img src="assets/figma/case2-logo-neospectra.svg" alt="NEOSPECTRA" class="logo-neospectra" draggable="false">
+        </div>
+        <div class="case2-slide-copy banner-copy">
+          <h1 class="case-hero-title title-grad">GeoAqua AI</h1>
+          <p class="case-hero-sub-med">Marine Territory &amp;<br>Aquaculture Monitoring<br>Platform</p>
+        </div>
+      </div>
+
+      <!-- Role + Headline + UI Mockup -->
+      <div class="case-split-row case-role-row">
+        <div class="case-left-col">
+          <div class="role-row">
+            <span class="role-label">담당 역할:</span>
+            <span class="role-tag">
+              <img src="assets/figma/bracket-left.svg" alt="" class="bracket">
+              <span>UI/UX 디자인 (정보구조 설계, 데이터 시각화 UI, 워크플로우 기획)</span>
+              <img src="assets/figma/bracket-right.svg" alt="" class="bracket bracket-r">
+            </span>
+          </div>
+          <h2 class="case-section-h2">해양영토 원격탐사 데이터 시각화 및 AI 분석 플랫폼 UI/UX</h2>
+        </div>
+        <div class="case-right-media">
+          <img src="assets/figma/case2-ui-top.png" alt="GeoAqua AI Platform UI" class="case-ui-img" loading="lazy">
+        </div>
+      </div>
+
+      <!-- Background & Goal -->
+      <div class="case-split-row case-overview-row">
+        <h2 class="case-section-h2">디자인 배경 및 목표</h2>
+        <p class="case-body-lg">전문적인 위성·항공 원격탐사 데이터와 방대한 AI 분석 결과를 일반 실무자가 직관적으로 이해하기 어렵다는 한계를 해결하기 위해, 복잡한 공간 데이터를 한눈에 탐색·비교·판독할 수 있는 사용자 중심의 데이터 시각화 플랫폼을 설계했습니다.</p>
+      </div>
+
+      <!-- Strategy Timeline Rows -->
+      <div class="case-strategy-block">
+        <h2 class="case-section-h2">주요 UX/UI 설계 전략</h2>
+        <div class="case2-strategy-list">
+          <div class="strategy-line case2-line" aria-hidden="true"></div>
+
+          <div class="strategy-row">
+            <div class="strategy-pill">데이터 중심의 직관적<br>워크플로우 설계</div>
+            <p class="strategy-desc">‘영상 입력 → 마스크 적용 → AI 자동 탐지 → 통계 확인 및 데이터(SHP/이미지) 추출’로 이어지는 4단계 핵심 과업을 한 화면 내에서 끊김 없이 수행할 수 있도록 레이아웃을 구조화했습니다.</p>
+          </div>
+
+          <div class="strategy-row">
+            <div class="strategy-pill">시계열 변화<br>데이터 시각화</div>
+            <p class="strategy-desc">과거와 최신 영상을 동일 뷰포트에서 나란히 대조하고, AI 탐지 마스크 레이어를 On/Off 하며<br>양식장 및 해상시설물의 증감과 면적 변화를 즉각적으로 인지할 수 있는 비교 UI를 설계했습니다.</p>
+          </div>
+
+          <div class="strategy-row">
+            <div class="strategy-pill">고밀도 공간정보의<br>시각적 위계 정리</div>
+            <p class="strategy-desc">광범위한 연안 지도 위에서 다수의 객체와 속성 데이터가 겹쳐 보일 때 발생하는 시각적 피로도를 줄이기 위해, 다크 톤 기반의 전문 GIS 인터페이스와 명확한 컬러 코딩을 적용했습니다.</p>
+          </div>
+
+          <div class="strategy-row">
+            <div class="strategy-pill">업무 시나리오<br>기반 화면 구성</div>
+            <p class="strategy-desc">불법·무허가 양식장 식별, 방치 시설물 탐지 등 실무자의 실제 행정 목적에 맞춰 필요한 분석 도구와 통계 패널에 빠르게 접근할 수 있도록 UI 복잡도를 최소화했습니다.</p>
+          </div>
+        </div>
+      </div>
+
+      <!-- Video 2 (AQF) -->
+      <div class="case-video-block">
+        <div class="video-frame">
+          <video class="case-video" controls playsinline preload="metadata" poster="assets/video/aqf-poster.jpg">
+            <source src="assets/video/aqf-web.mp4" type="video/mp4">
+          </video>
+        </div>
+      </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- SCREEN 3: CASE 3 EXPANDED (72:21102) -->
+  <section id="screen-case-3" class="case-detail-screen" aria-label="Case 3: SIMMETA LiDARRecon">
+    <div class="case-scroll-surface case-surface-3">
+      <div class="case-container">
+      <button type="button" class="back-to-projects-btn" data-back-projects>← Back to Projects</button>
+
+      <!-- Hero Banner -->
+      <div class="case-banner case3-banner">
+        <img src="assets/figma/case3-cover-1.png" alt="" class="banner-bg case3-cover-base" draggable="false">
+        <img src="assets/figma/case3-cover-2.png" alt="SIMMETA LiDARRecon Road Mapping" class="banner-bg case3-cover-top" draggable="false">
+        <div class="case3-slide-copy banner-copy">
+          <img src="assets/figma/case3-logo-simmeta.svg" alt="SIMMETA" class="case3-logo-simmeta" draggable="false">
+          <img src="assets/figma/case3-logo-lidarrecon.svg" alt="LiDARRecon" class="case3-logo-lidar" draggable="false">
+          <p class="case-hero-sub-med">AI Road Mapping &amp;<br>LiDAR Segmentation Tool</p>
+        </div>
+      </div>
+
+      <!-- Role + Headline + UI Mockup -->
+      <div class="case-split-row case-role-row">
+        <div class="case-left-col">
+          <div class="role-row">
+            <span class="role-label">담당 역할:</span>
+            <span class="role-tag">
+              <img src="assets/figma/bracket-left.svg" alt="" class="bracket">
+              <span>프로덕트 기획 (IA/워크플로우 설계) 및 UI/UX 디자인 총괄</span>
+              <img src="assets/figma/bracket-right.svg" alt="" class="bracket bracket-r">
+            </span>
+          </div>
+          <h2 class="case-section-h2">포인트 클라우드<br>기반 정밀도로지도<br>구축 솔루션 기획 및 UI/UX 설계</h2>
+        </div>
+        <div class="case-right-media">
+          <img src="assets/figma/case3-ui-top.png" alt="SIMMETA LiDARRecon Workspace UI" class="case-ui-img" loading="lazy">
+        </div>
+      </div>
+
+      <!-- Background & Goal -->
+      <div class="case-split-row case-overview-row">
+        <h2 class="case-section-h2">디자인 배경 및 목표</h2>
+        <p class="case-body-lg">3D LiDAR 포인트 클라우드에서 차선·노면 표지 등 정밀도로지도(HD Map) 객체를 AI로 자동 추출하고 편집하는 데스크톱 솔루션입니다. 초기 기획 단계부터 참여해 전체 기능 구조(IA), 사용자 작업 시퀀스, 다크 모드 기반의 전문 CAD/GIS 인터페이스를 0-to-1으로 설계하여 복잡한 3D 공간 데이터를 직관적으로 다룰 수 있는 작업 환경을 구축했습니다.</p>
+      </div>
+
+      <!-- Strategy + Multi-panel CAD Showcase (76:9159) -->
+      <div class="case-strategy-block">
+        <h2 class="case-section-h2">주요 UX/UI 설계 전략</h2>
+        <div class="case3-strategy-grid">
+          <div class="strategy-pills-col">
+            <div class="strategy-line" aria-hidden="true"></div>
+            <div class="strategy-pill">엔드투엔드 HD Map<br>구축 워크플로우 정립</div>
+            <div class="strategy-pill">작업 맥락에 맞춘<br>3분할 워크스페이스 설계</div>
+            <div class="strategy-pill">고밀도 3D 데이터의<br>시각적 위계 및 다크 UI 최적화</div>
+            <div class="strategy-pill">전문 CAD 편집 및<br>속성 데이터 연동 UX</div>
+          </div>
+
+          <div class="case3-showcase">
+            <img src="assets/figma/case3-strategy.png" alt="SIMMETA LiDARRecon UI Architecture" class="case-ui-img" loading="lazy">
+          </div>
+        </div>
+      </div>
+
+      <!-- Video 3 (LR) -->
+      <div class="case-video-block">
+        <h3 class="video-caption">SOFTWARE PILOT: CORE WORKFLOW DEMO</h3>
+        <div class="video-frame">
+          <video class="case-video" controls playsinline preload="metadata" poster="assets/video/lr-poster.jpg">
+            <source src="assets/video/lr-web.mp4" type="video/mp4">
+          </video>
+        </div>
+      </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- SCREEN 4: ABOUT (86:11367) -->
+  <section id="screen-about" class="about-screen" aria-label="About Pak Robert">
+    <!-- Full-bleed Figma oval glow behind About -->
+    <div class="about-global-oval" aria-hidden="true">
+      <img src="assets/figma/ellipse-glow.svg" alt="">
+    </div>
+
+    <div class="about-stage">
+      <!-- Background DESIGN / UI/UX typography (56% opacity per Figma 88:13633) -->
+      <div class="about-design-wordmark" aria-hidden="true">
+        <img src="assets/figma/design-wordmark.svg" alt="">
+      </div>
+      <div class="about-uiux-wordmark" aria-hidden="true">
+        <img src="assets/figma/uiux-wordmark.svg" alt="">
+      </div>
+
+      <!-- Left Content Column (88:13615) -->
+      <div class="about-left-col">
+        <h1 class="about-name">PAK ROBERT</h1>
+        <p class="about-role">UI/UX Designer &amp; Project Manager</p>
+
+        <div class="about-bio">
+          <p>복잡한 기술을 직관적인 화면으로 풀어내는 디자이너입니다. 리서치를 바탕으로 낯선</p>
+          <p>분야를 빠르게 습득하며, IA·워크플로우 설계부터 최종 UI까지 제품을만듭니다.</p>
+          <p>AI, 3D 공간정보, 공공 플랫폼 등 복잡한 소프트웨어를 직접 설계해 온 경험이 저의 가장 큰 강점입니다.</p>
+        </div>
+
+        <div class="about-info-and-tools">
+          <div class="about-info-pills">
+            <div class="info-pill">Uzbekistan, February 22, 1992</div>
+            <div class="info-pill">+82 10 7633 7440</div>
+            <div class="info-pill">robikparkrbk@gmail.com</div>
+            <div class="info-pill">Seoul, South Korea</div>
+          </div>
+
+          <div class="about-tools-grid" aria-label="Design Tools Proficiency">
+            <div class="tool-item">
+              <div class="tool-icon tool-icon-figma">
+                <img src="assets/figma/tool-figma-bg.svg" alt="" class="tf-bg">
+                <img src="assets/figma/tool-figma-p1.svg" alt="" class="tf-p1">
+                <img src="assets/figma/tool-figma-p2.svg" alt="" class="tf-p2">
+                <img src="assets/figma/tool-figma-p2b.svg" alt="" class="tf-p2b">
+                <img src="assets/figma/tool-figma-p3.svg" alt="" class="tf-p3">
+                <img src="assets/figma/tool-figma-p4.svg" alt="" class="tf-p4">
+              </div>
+              <img src="assets/figma/dots-5.svg" alt="5 out of 5" class="tool-dots">
+            </div>
+
+            <div class="tool-item">
+              <img src="assets/figma/tool-ae.svg" alt="After Effects" class="tool-icon">
+              <img src="assets/figma/dots-3.svg" alt="3 out of 5" class="tool-dots">
+            </div>
+
+            <div class="tool-item">
+              <img src="assets/figma/tool-ai.svg" alt="Illustrator" class="tool-icon">
+              <img src="assets/figma/dots-5.svg" alt="5 out of 5" class="tool-dots">
+            </div>
+
+            <div class="tool-item">
+              <img src="assets/figma/tool-pr.svg" alt="Premiere Pro" class="tool-icon">
+              <img src="assets/figma/dots-3.svg" alt="3 out of 5" class="tool-dots">
+            </div>
+
+            <div class="tool-item">
+              <img src="assets/figma/tool-ps.svg" alt="Photoshop" class="tool-icon">
+              <img src="assets/figma/dots-5.svg" alt="5 out of 5" class="tool-dots">
+            </div>
+
+            <div class="tool-item">
+              <img src="assets/figma/tool-blender.svg" alt="Blender" class="tool-icon">
+              <img src="assets/figma/dots-3.svg" alt="3 out of 5" class="tool-dots">
+            </div>
+          </div>
+        </div>
+
+        <h2 class="about-skills-title">SKILLS</h2>
+        <ul class="about-skills-list">
+          <li>Product Planning &amp; Strategy (0-to-1)</li>
+          <li>Domain Research &amp; Analysis</li>
+          <li>Information Architecture (IA) &amp; User Flow</li>
+          <li>UI/UX Design</li>
+          <li>Data &amp; Spatial Visualization</li>
+          <li>Design Systems &amp; Prototyping</li>
+          <li>Marketing &amp; Visual Design</li>
+          <li>Cross-Functional Collaboration &amp; Communication</li>
+        </ul>
+
+        <button type="button" id="about-pdf-btn" class="about-download-btn">이력서 다운로드</button>
+      </div>
+
+      <!-- Portrait (exact Figma 87:13279 placement & flip, no fade mask) -->
+      <div class="about-portrait-wrap">
+        <div class="about-portrait-flip">
+          <img src="assets/figma/about-portrait.png" alt="Pak Robert" class="about-portrait" draggable="false">
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Non-intrusive Toast Notification for Placeholder CV -->
+  <div id="toast" class="toast" role="status" aria-live="polite"></div>
+
+  <script src="app.js"></script>
+</body>
+</html>
