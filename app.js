@@ -103,12 +103,7 @@ const CV_DOWNLOAD_FILENAME = "UI UX 디자이너_PAK ROBERT.pdf";
     }, 3800);
   }
 
-  function handleResumeDownload() {
-    const url = CV_PDF_URL.trim();
-    if (!url) {
-      showToast("Резюме (PDF) пока не прикреплено. Добавьте ссылку или файл в CV_PDF_URL в файле app.js.");
-      return;
-    }
+  function openInNewTab(url) {
     const link = document.createElement("a");
     link.href = url;
     link.target = "_blank";
@@ -116,6 +111,15 @@ const CV_DOWNLOAD_FILENAME = "UI UX 디자이너_PAK ROBERT.pdf";
     document.body.appendChild(link);
     link.click();
     document.body.removeChild(link);
+  }
+
+  function handleResumeDownload() {
+    const url = CV_PDF_URL.trim();
+    if (!url) {
+      showToast("Резюме (PDF) пока не прикреплено. Добавьте ссылку или файл в CV_PDF_URL в файле app.js.");
+      return;
+    }
+    openInNewTab(url);
   }
 
   /* ---------------------------------------------------------
@@ -417,6 +421,12 @@ const CV_DOWNLOAD_FILENAME = "UI UX 디자이너_PAK ROBERT.pdf";
 
   function openActiveCaseDetail() {
     if (currentScreen !== "projects" || isTransitioning) return;
+    const currentSlide = caseSlides[activeCase];
+    const pdfUrl = currentSlide ? currentSlide.dataset.pdfUrl : "";
+    if (pdfUrl) {
+      openInNewTab(pdfUrl);
+      return;
+    }
     setScreen(`case-${activeCase + 1}`);
   }
 
